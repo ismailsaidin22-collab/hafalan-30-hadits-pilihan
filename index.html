@@ -41,11 +41,18 @@ button.on{background:var(--gold);color:#3a2a00;border-color:var(--gold)}
 .grid button.done{background:var(--pri);color:#fff;border-color:var(--pri2)}
 .grid button.cur{outline:3px solid var(--gold)}
 .win{display:none;text-align:center;margin-top:16px;padding:14px;border-radius:20px;background:var(--gold);color:#3a2a00;font-weight:600}
-footer{text-align:center;color:var(--sub);font-size:.85rem;margin-top:24px}
+.marq{overflow:hidden;background:var(--pri);color:#fff;border-radius:999px;padding:8px 0;margin-bottom:6px;box-shadow:var(--shadow)}
+.marq .tr{display:inline-flex;white-space:nowrap;animation:run 28s linear infinite;will-change:transform}
+.marq span{padding-right:60px;font-weight:500}
+@keyframes run{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marq .tr{animation-duration:90s}}
+footer{text-align:center;color:var(--sub);font-size:.85rem;margin-top:24px;line-height:1.7}
+footer a{color:var(--pri2);text-decoration:underline;font-weight:600}
 </style>
 </head>
 <body>
 <div class="wrap">
+<div class="marq"><div class="tr"><span>🌟 Selamat datang di game edukasi edisi menghafal hadits 30 pilihan by IZUHA COMPANY 🌟</span><span>🌟 Selamat datang di game edukasi edisi menghafal hadits 30 pilihan by IZUHA COMPANY 🌟</span><span>🌟 Selamat datang di game edukasi edisi menghafal hadits 30 pilihan by IZUHA COMPANY 🌟</span><span>🌟 Selamat datang di game edukasi edisi menghafal hadits 30 pilihan by IZUHA COMPANY 🌟</span></div></div>
 <header>
 <div class="mini">MI Kelas 1 · Ayo Menghafal</div>
 <h1>🌙 30 Hadist Pilihan</h1>
@@ -68,7 +75,7 @@ footer{text-align:center;color:var(--sub);font-size:.85rem;margin-top:24px}
 <div class="nav"><button id="prev">← Sebelumnya</button><button id="next" class="pri">Berikutnya →</button></div>
 </main>
 <div class="grid" id="grid"></div>
-<footer>Ketuk nomor untuk pindah hadist. Ulangi sampai lancar ya! 💚</footer>
+<footer>Ketuk nomor untuk pindah hadist. Ulangi sampai lancar ya! 💚<br>Powered by IZUHA COMPANY TEAM ©2026 · WA <a href="https://wa.me/6285263700456" target="_blank" rel="noopener">085263700456</a></footer>
 </div>
 <script>
 var H=[
